@@ -1,0 +1,5 @@
+{
+  "name": "WeatherSphere",
+  "description": "Real-time weather forecast application with hourly and weekly forecasts, featuring a clean interface similar to Google Weather.",
+  "requestFramePermissions": ["geolocation"]
+}
